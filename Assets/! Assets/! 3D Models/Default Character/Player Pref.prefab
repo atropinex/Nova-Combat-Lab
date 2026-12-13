@@ -84,6 +84,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: -891658111615932199, guid: 7b9514f4fa9ace942a75bd2d65eed078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bd2b69f5864fbd0469300771efa90c92, type: 2}
+    - target: {fileID: -891658111615932199, guid: 7b9514f4fa9ace942a75bd2d65eed078, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: bbae9d5febc4dbc4bae80f6573ed8c03, type: 2}
@@ -103,6 +107,10 @@ PrefabInstance:
       propertyPath: m_Materials.Array.size
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 1630794972795428178, guid: 7b9514f4fa9ace942a75bd2d65eed078, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 63be013210351744babc332c2c7638c8, type: 2}
     - target: {fileID: 1630794972795428178, guid: 7b9514f4fa9ace942a75bd2d65eed078, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
@@ -159,6 +167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b54ccc6a3af20a3438a50c3becb0f08e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerView
+  _camera: {fileID: 0}
 --- !u!114 &2094809100153477026
 MonoBehaviour:
   m_ObjectHideFlags: 0
